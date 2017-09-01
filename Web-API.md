@@ -4,3 +4,13 @@ All data exchanged between the user, the simulation models and databases are med
 # Getting started
 Using the API requires a user account and a method to send and receive HTTP calls.  Create an account here: https://ofoot.wsu.edu/
 
+# Endpoint Reference
+* Base URL: https://ofoot.wsu.edu/api/
+
+| Method | Endpoint | Description | Returns | Body |
+| --- | --- | --- | --- | --- |
+| GET | /farm | Returns all farms | Farms | NA |
+| GET | /farm/{id} | Returns farm of id {id} | Farm | NA |
+| PUT | /farm/{id} | Updates farm of id {id} | Farm | Farm |
+| POST | /farm | Adds a farm | Farm | Farm |
+| DELETE | /farm/{id} | Deletes farm of id {id} | NA | NA |
