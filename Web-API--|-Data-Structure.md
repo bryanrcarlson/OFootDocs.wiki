@@ -193,3 +193,66 @@
 ```
 
 ## Farm Event
+```javascript
+{
+   "FarmEventId":16091,
+   "Date":107,
+   "RelativeYear":1,
+   "ManagementId":1,
+   "Management":null,
+   "FarmOperationId":66,
+   "FarmOperation":{
+      "FarmOperationId":66,
+      "Name":"Cultipacker, roller",
+      "Description":"Consists of an inline gang of ridged rollers followed by one or more rows of staggered field cultivator shanks, followed by a second row of ridged rollers.",
+      "DieselLPerHa":5.7994528626,
+      "AverageSpeedKph":9.66,
+      "TractorWeightKg":3000.0,
+      "TractorLifeSpanHr":7000.0,
+      "ImplementWeightKg":1000.0,
+      "ImplementLifeSpanHr":1000.0,
+      "StorageAreaSquareMeter":10.0,
+      "TimeOfOperationHrPerHa":0.690131124913734,
+      "FarmProcessTypes":[
+         {
+            "FarmProcessTypeId":"TillageProcess",
+            "FarmOperations":[
+
+            ]
+         },
+         {
+            "FarmProcessTypeId":"UseMachineryProcess",
+            "FarmOperations":[
+
+            ]
+         }
+      ]
+   },
+   "FarmProcesses":[
+      {
+         "FarmProcessId":31926,
+         "FarmEventId":16091,
+         "FarmResourceId":null,
+         "FarmResource":null,
+         "ResourceQuantity":null,
+         "ProcessType":"TillageProcess",
+         "DoesTerminateCrop":false,
+         "PercentBiomassLiving":null,
+         "PercentBiomassRemoved":null,
+         "PercentBiomassResidue":null
+      },
+      {
+         "FarmProcessId":31927,
+         "FarmEventId":16091,
+         "FarmResourceId":null,
+         "FarmResource":null,
+         "ResourceQuantity":null,
+         "ProcessType":"UseMachineryProcess",
+         "DoesTerminateCrop":false,
+         "PercentBiomassLiving":null,
+         "PercentBiomassRemoved":null,
+         "PercentBiomassResidue":null
+      }
+   ]
+}
+```
