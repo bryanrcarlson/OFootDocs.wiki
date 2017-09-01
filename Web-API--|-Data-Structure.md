@@ -269,7 +269,7 @@ The following are examples of datatypes used by the Web API
 }
 ```
 
-## Farm Infrstructure
+## Farm Infrastructure
 ```javascript
 {
     "FarmInfrastructureId": 2,
