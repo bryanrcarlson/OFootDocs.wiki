@@ -1,4 +1,4 @@
-# The following are examples of datatypes used by the Web API
+The following are examples of datatypes used by the Web API
 
 ## Farm
 ```javascript
