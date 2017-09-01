@@ -256,3 +256,71 @@ The following are examples of datatypes used by the Web API
    ]
 }
 ```
+
+## Farm Equipment
+```javascript
+{
+	"FarmEquipmentId": 1,
+	"Name": "Machinery, general",
+	"Description": "General machinery refers to farm implements and machines used for lighter chores such as mowing or spreading fertilizer.  Machinery in this category is made from lower-grade or lighter steel than that used in tillage machinery. Fuel burned in operating this equipment needs to be added in the \"Consumables\" section of the Farm Inventory.",
+	"Documentation": "Bochu et al 2013",
+	"Unit": "lb",
+	"ProductionGwp100a": 1.641
+}
+```
+
+## Farm Infrstructure
+```javascript
+{
+    "FarmInfrastructureId": 2,
+    "Name": "Greenhouse, glass walled",
+    "Description": "Glasshouse with non-reinforced concrete floor.  Area to enter is the footprint of the greenhouse.",
+    "Documentation": "Typical glasshouse in the NW with non-reinforced concrete slab and drainage with glass windows and roof. Lifetime of the building is 50 years.",
+    "Unit": "ft2",
+    "ProductionGwp100a": 28.11588
+}
+```
+
+## Farm Consumable/Resource
+```javascript
+{
+    "FarmResourceId": 1,
+    "Name": "Electricity (general USA)",
+    "Description": "Enter kWh used in a year",
+    "Documentation": "Hillier et al 2011",
+    "Unit": "kWh",
+    "ResourceType": "Energy",
+    "ProductionGwp100a": 0.576,
+    "FilePath": null,
+    "OrganicNitrogenPercentDryMass": null,
+    "PercentOfMassThatIsDry": null,
+    "IsMaturitySignificant": null
+}
+```
+
+## Farm Operation
+```javascript
+{
+    "FarmOperationId": 2,
+    "Name": "Aerator, field surface, ground driven",
+    "Description": "AerWay tool .  5 degree gang angle setting.  Ground driven  8\" knife-tines mounted on a rotating shaft pulled across the soil, punch holes and shatter soil sideways as the blades rotate out of the soil.  Little inversion or residue burial.",
+    "DieselLPerHa": 4.2092803035,
+    "AverageSpeedKph": 9.66,
+    "TractorWeightKg": 3000,
+    "TractorLifeSpanHr": 7000,
+    "ImplementWeightKg": 1000,
+    "ImplementLifeSpanHr": 1000,
+    "StorageAreaSquareMeter": 10,
+    "TimeOfOperationHrPerHa": 0.690131124913734,
+    "FarmProcessTypes": [
+        {
+            "FarmProcessTypeId": "TillageProcess",
+            "FarmOperations": []
+        },
+        {
+            "FarmProcessTypeId": "UseMachineryProcess",
+            "FarmOperations": []
+        }
+    ]
+}
+```
