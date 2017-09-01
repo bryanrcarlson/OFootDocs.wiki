@@ -4,6 +4,7 @@ All data exchanged between the user, the simulation models and databases are med
 # Getting started
 Using the API requires a user account and a method to send and receive HTTP calls.  Create an account here: https://ofoot.wsu.edu/
 
+Data types and structure can be found here: [Web API | Data Structure](https://github.com/bryanrcarlson/OFootDocs/wiki/Web-API--%7C-Data-Structure)
 # Endpoint Reference
 Base URL: https://ofoot.wsu.edu/api/
 
